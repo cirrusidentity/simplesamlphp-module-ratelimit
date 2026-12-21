@@ -48,7 +48,6 @@ class RateLimit
     public function loopDetection(Request $request): Response
     {
 
-        /** @var string|null $stateId */
         $stateId = $request->query->get('StateId');
         if ($stateId === null) {
             throw new BadRequest('Missing required StateId query parameter.');
