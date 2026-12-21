@@ -25,6 +25,12 @@
         "simplesamlphp/simplesamlphp-test-framework": "~1.8"
     },
     "config": {
+        "policy": {
+            "advisories": {
+                "block": false,
+                "audit": "report"
+            }
+        },
         "audit": {
             "ignore": [
                 "PKSA-4y26-97zb-p98g",
